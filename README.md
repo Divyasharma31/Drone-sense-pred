@@ -1,8 +1,8 @@
-# AEGIS EYE (C2A Platform)
+# Drone-sense-prediction (C2A Platform)
 ### *Advanced Disaster Management & Predictive Intelligence System*
 
 ## 📝 About
-**AEGIS EYE** is an end-to-end disaster intelligence platform designed to maximize the efficacy of search-and-rescue (SAR) missions. By combining real-time aerial computer vision with predictive geological modeling, the system provides a unified command-and-control interface that transforms raw drone telemetry into actionable life-saving intelligence.
+**Drone-sense-prediction ** is an end-to-end disaster intelligence platform designed to maximize the efficacy of search-and-rescue (SAR) missions. By combining real-time aerial computer vision with predictive geological modeling, the system provides a unified command-and-control interface that transforms raw drone telemetry into actionable life-saving intelligence.
 
 ---
 
